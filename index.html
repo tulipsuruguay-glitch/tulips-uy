@@ -1,0 +1,123 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+<meta charset="utf-8">
+<title>Tulips · Accesorios</title>
+<meta name="claude:search" content="Tienda online de accesorios Tulips: collares, pulseras de piedras, de hilo, de playa y de salir, cadenas brillantes para fiesta y tobilleras. Tiene buscador, filtro por precio, secciones y carrito que envía el pedido por WhatsApp. Diseño juvenil, colorido y rosado.">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<style>
+:root{--bg:#fff7fb;--card:#fff;--tx:#2a1a28;--mut:#7d6578;--pk:#ff4fa3;--lil:#9b6bff;--bd:#f3d6e6;--sh:0 6px 20px rgba(255,79,163,.15);box-sizing:border-box;padding-top:env(safe-area-inset-top,0px);padding-bottom:env(safe-area-inset-bottom,0px)}
+@media (prefers-color-scheme:dark){:root:not([data-theme="light"]){--bg:#1a1019;--card:#27172a;--tx:#fbeaf5;--mut:#c4a5bd;--bd:#432742;--sh:none;color-scheme:dark}}
+:root[data-theme="dark"]{--bg:#1a1019;--card:#27172a;--tx:#fbeaf5;--mut:#c4a5bd;--bd:#432742;--sh:none;color-scheme:dark}
+*{box-sizing:border-box}html{scroll-padding-top:env(safe-area-inset-top,0px)}
+body{margin:0;background:var(--bg);color:var(--tx);font-family:"Trebuchet MS",system-ui,sans-serif}
+body::before{content:"";position:fixed;inset:0 0 auto;height:env(safe-area-inset-top,0px);background:var(--bg);z-index:10}
+header{position:sticky;top:env(safe-area-inset-top,0px);z-index:9;background:var(--bg);display:flex;gap:10px;align-items:center;padding:10px 14px;border-bottom:1px solid var(--bd)}
+.logo{font-weight:800;font-size:22px;background:linear-gradient(90deg,var(--pk),var(--lil));-webkit-background-clip:text;background-clip:text;color:transparent}
+#q{flex:1;min-width:0;padding:10px 14px;border-radius:99px;border:1px solid var(--bd);background:var(--card);color:var(--tx);font-size:15px}
+.cartb{position:relative;border:0;background:var(--pk);color:#fff;border-radius:99px;padding:10px 14px;font-size:15px;cursor:pointer}
+.cartb b{margin-left:4px}
+.hero{padding:34px 18px;text-align:center;background:linear-gradient(135deg,#ffd1ea,#e0d2ff);color:#2a1a28}
+.hero h1{margin:0 0 8px;font-size:30px}.hero p{margin:0 0 16px}
+.btn{display:inline-block;border:0;background:var(--tx);color:var(--bg);padding:12px 22px;border-radius:99px;font-weight:700;cursor:pointer;text-decoration:none}
+.hero .btn{background:#2a1a28;color:#fff}
+main{max-width:980px;margin:auto;padding:16px}
+.chips{display:flex;gap:8px;overflow-x:auto;padding-bottom:6px}
+.chip{flex:none;border:1px solid var(--bd);background:var(--card);color:var(--tx);padding:8px 14px;border-radius:99px;cursor:pointer;font-size:14px}
+.chip.on{background:var(--pk);border-color:var(--pk);color:#fff}
+.tools{display:flex;flex-wrap:wrap;gap:14px;align-items:center;margin:14px 0;color:var(--mut);font-size:14px}
+.tools input[type=range]{accent-color:var(--pk)}
+select{padding:8px;border-radius:10px;border:1px solid var(--bd);background:var(--card);color:var(--tx)}
+.grid{display:grid;grid-template-columns:repeat(auto-fill,minmax(150px,1fr));gap:12px}
+.p{background:var(--card);border-radius:18px;overflow:hidden;box-shadow:var(--sh);border:1px solid var(--bd);display:flex;flex-direction:column}
+.ph{aspect-ratio:1;display:grid;place-items:center;font-size:44px}
+.pb{padding:10px;display:flex;flex-direction:column;gap:4px;flex:1}
+.pb small{color:var(--mut)}.pb strong{color:var(--pk)}
+.add{margin-top:auto;border:0;background:var(--lil);color:#fff;padding:9px;border-radius:12px;cursor:pointer;font-weight:700}
+.empty{grid-column:1/-1;text-align:center;color:var(--mut);padding:30px}
+footer{text-align:center;color:var(--mut);padding:26px 14px;font-size:14px}
+#dr{position:fixed;top:0;right:0;bottom:0;width:min(380px,100%);background:var(--card);z-index:20;transform:translateX(100%);transition:.25s;display:flex;flex-direction:column;padding:calc(14px + env(safe-area-inset-top,0px)) 14px calc(14px + env(safe-area-inset-bottom,0px));box-shadow:-8px 0 30px rgba(0,0,0,.25)}
+#dr.open{transform:none}
+#items{flex:1;overflow:auto}
+.it{display:flex;gap:8px;align-items:center;padding:8px 0;border-bottom:1px solid var(--bd);font-size:14px}
+.it span{flex:1}.it button{border:1px solid var(--bd);background:var(--bg);color:var(--tx);border-radius:8px;width:28px;height:28px;cursor:pointer}
+.tot{display:flex;justify-content:space-between;font-weight:800;margin:12px 0;font-size:18px}
+.wa{background:#25d366;color:#fff;text-align:center}
+.x{align-self:flex-end;border:0;background:none;color:var(--tx);font-size:24px;cursor:pointer}
+</style>
+</head>
+<body>
+<header>
+  <span class="logo">Tulips ✿</span>
+  <input id="q" type="search" placeholder="Buscar collares, pulseras…" aria-label="Buscar">
+  <button class="cartb" id="cb" aria-label="Abrir carrito">🛍️<b id="cn">0</b></button>
+</header>
+<section class="hero">
+  <h1>Brillá a tu manera ✨</h1>
+  <p>Collares, pulseras y tobilleras para todos los días y para salir.</p>
+  <a class="btn" href="#cat">Ver catálogo</a>
+</section>
+<main id="cat">
+  <div class="chips" id="chips"></div>
+  <div class="tools">
+    <label>Hasta <b id="pv"></b> <input id="pr" type="range" step="50"></label>
+    <label>Ordenar <select id="so"><option value="d">Destacados</option><option value="a">Precio: menor a mayor</option><option value="b">Precio: mayor a menor</option></select></label>
+  </div>
+  <div class="grid" id="g"></div>
+</main>
+<footer>© 2026 Tulips · Escribinos por WhatsApp para coordinar tu pedido 💌</footer>
+<aside id="dr" aria-label="Carrito">
+  <button class="x" id="cx" aria-label="Cerrar">×</button>
+  <h2 style="margin:0 0 8px">Tu carrito</h2>
+  <div id="items"></div>
+  <div class="tot"><span>Total</span><span id="tt">$0</span></div>
+  <a class="btn wa" id="wa" href="#" target="_blank" rel="noopener">Pedir por WhatsApp</a>
+</aside>
+<script>
+// EDITÁ ESTO: tu número (con código de país, sin + ni espacios) y tus productos
+var WHATSAPP="59800000000";
+var P=[
+{n:"Collar corazón dorado",c:"Collares",p:690,e:"💛",bg:"#ffe3b8"},
+{n:"Collar perlas mini",c:"Collares",p:890,e:"🤍",bg:"#fde4f0"},
+{n:"Collar mariposa",c:"Collares",p:750,e:"🦋",bg:"#e0d2ff"},
+{n:"Pulsera piedras rosa",c:"Pulseras de piedras",p:550,e:"🌸",bg:"#ffd1ea"},
+{n:"Pulsera piedras azul",c:"Pulseras de piedras",p:550,e:"💎",bg:"#cfe6ff"},
+{n:"Pulsera de hilo trenzada",c:"Pulseras de hilo",p:300,e:"🧶",bg:"#ffe0cf"},
+{n:"Pack hilo x3 colores",c:"Pulseras de hilo",p:450,e:"🌈",bg:"#e3f8d8"},
+{n:"Pulsera playa conchas",c:"Pulseras de playa",p:480,e:"🐚",bg:"#d4f3f0"},
+{n:"Pulsera playa sol",c:"Pulseras de playa",p:420,e:"🌞",bg:"#fff1b8"},
+{n:"Pulsera salida brillos",c:"Pulseras de salir",p:650,e:"✨",bg:"#eadcff"},
+{n:"Cadena brillante plateada",c:"Cadenas de fiesta",p:950,e:"⛓️",bg:"#e6e9f5"},
+{n:"Cadena strass noche",c:"Cadenas de fiesta",p:1100,e:"💫",bg:"#dcd3ff"},
+{n:"Tobillera Tulips dorada",c:"Tobilleras",p:520,e:"🌷",bg:"#ffd9e6"},
+{n:"Tobillera dijes mar",c:"Tobilleras",p:580,e:"🐬",bg:"#d4eaff"}
+];
+var cats=["Todo"].concat(P.map(function(x){return x.c}).filter(function(v,i,a){return a.indexOf(v)==i}));
+var cat="Todo",cart={},mx=Math.max.apply(null,P.map(function(x){return x.p}));
+var $=function(i){return document.getElementById(i)};
+var pr=$("pr");pr.min=0;pr.max=mx;pr.value=mx;
+function money(n){return "$"+n.toLocaleString("es-UY")}
+function chips(){$("chips").innerHTML=cats.map(function(c){return '<button class="chip'+(c==cat?' on':'')+'" data-c="'+c+'">'+c+'</button>'}).join("")}
+function render(){
+  var q=$("q").value.toLowerCase().trim(),m=+pr.value;$("pv").textContent=money(m);
+  var l=P.map(function(x,i){x.i=i;return x}).filter(function(x){return (cat=="Todo"||x.c==cat)&&x.p<=m&&(x.n+" "+x.c).toLowerCase().indexOf(q)>-1});
+  var s=$("so").value;if(s=="a")l.sort(function(a,b){return a.p-b.p});if(s=="b")l.sort(function(a,b){return b.p-a.p});
+  $("g").innerHTML=l.length?l.map(function(x){return '<div class="p"><div class="ph" style="background:'+x.bg+'">'+x.e+'</div><div class="pb"><small>'+x.c+'</small><span>'+x.n+'</span><strong>'+money(x.p)+'</strong><button class="add" data-i="'+x.i+'">Agregar</button></div></div>'}).join(""):'<div class="empty">No encontramos nada con esos filtros 🥲</div>';
+}
+function cartUI(){
+  var k=Object.keys(cart),t=0,n=0,txt="Hola Tulips! Quiero hacer este pedido:%0A";
+  $("items").innerHTML=k.length?k.map(function(i){var x=P[i],q=cart[i];t+=x.p*q;n+=q;txt+=q+" x "+encodeURIComponent(x.n)+" ("+money(x.p*q)+")%0A";return '<div class="it"><span>'+x.n+'<br><small>'+money(x.p)+'</small></span><button data-m="'+i+'">−</button><b>'+q+'</b><button data-a="'+i+'">+</button></div>'}).join(""):'<p style="color:var(--mut)">Todavía no agregaste nada 💭</p>';
+  $("tt").textContent=money(t);$("cn").textContent=n;
+  $("wa").href="https://wa.me/"+WHATSAPP+"?text="+txt+"Total: "+money(t);
+}
+function add(i,d){cart[i]=(cart[i]||0)+d;if(cart[i]<=0)delete cart[i];cartUI()}
+$("chips").onclick=function(e){if(e.target.dataset.c){cat=e.target.dataset.c;chips();render()}};
+$("g").onclick=function(e){if(e.target.dataset.i){add(e.target.dataset.i,1);$("dr").classList.add("open")}};
+$("items").onclick=function(e){var d=e.target.dataset;if(d.a)add(d.a,1);if(d.m)add(d.m,-1)};
+$("q").oninput=render;pr.oninput=render;$("so").onchange=render;
+$("cb").onclick=function(){$("dr").classList.add("open")};
+$("cx").onclick=function(){$("dr").classList.remove("open")};
+chips();render();cartUI();
+</script>
+</body>
+</html>
